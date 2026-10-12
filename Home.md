@@ -1,4 +1,7 @@
-Welcome to the main wiki!
+# Welcome to the main wiki!
 
 
-See [](new page) for more info
+See [new page](/new page) for more info
+
+
+[text](newpage)
