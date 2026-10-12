@@ -1,7 +1,5 @@
 # Welcome to the main wiki!
 
 
-See [new page](/new page) for more info
+See [new page](newpage) for more info
 
-
-[text](newpage)
